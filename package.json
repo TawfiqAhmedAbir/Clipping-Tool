@@ -1,0 +1,5 @@
+{
+  "name": "clipper-saas",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"]
+}

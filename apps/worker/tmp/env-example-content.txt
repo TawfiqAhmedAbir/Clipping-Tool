@@ -1,0 +1,5 @@
+# Server configuration
+PORT=3001
+
+# Leave empty if ffmpeg is in PATH, otherwise specify full path
+FFMPEG_PATH=
